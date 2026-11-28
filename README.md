@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0015-3sum) |
+| [0047-permutations-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0148-sort-list) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0064-minimum-path-sum) |
@@ -447,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0047-permutations-ii) |
 | [0113-path-sum-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0257-binary-tree-paths) |
 ## Binary Lifting
