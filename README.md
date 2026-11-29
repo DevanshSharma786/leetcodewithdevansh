@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0190-reverse-bits) |
+| [0191-number-of-1-bits](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0973-k-closest-points-to-origin) |
@@ -542,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0067-add-binary) |
 | [0190-reverse-bits](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0190-reverse-bits) |
+| [0191-number-of-1-bits](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0260-single-number-iii) |
 | [0342-power-of-four](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0342-power-of-four) |
