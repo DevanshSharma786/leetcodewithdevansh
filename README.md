@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0622-design-circular-queue) |
 | [0658-find-k-closest-elements](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0658-find-k-closest-elements) |
+| [0724-find-pivot-index](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0746-min-cost-climbing-stairs) |
@@ -636,6 +637,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0724-find-pivot-index) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/1588-sum-of-all-odd-length-subarrays) |
 ## String Matching
 |  |
