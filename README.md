@@ -259,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0560-subarray-sum-equals-k) |
+| [0605-can-place-flowers](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0605-can-place-flowers) |
 | [0622-design-circular-queue](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0622-design-circular-queue) |
 | [0658-find-k-closest-elements](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0658-find-k-closest-elements) |
 | [0724-find-pivot-index](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0724-find-pivot-index) |
@@ -387,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0179-largest-number) |
 | [0397-integer-replacement](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0397-integer-replacement) |
 | [0402-remove-k-digits](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0402-remove-k-digits) |
+| [0605-can-place-flowers](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0678-valid-parenthesis-string) |
 | [0881-boats-to-save-people](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0881-boats-to-save-people) |
