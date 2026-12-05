@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0027-remove-element) |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0020-valid-parentheses) |
@@ -570,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0064-minimum-path-sum) |
@@ -671,4 +674,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0208-implement-trie-prefix-tree) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
