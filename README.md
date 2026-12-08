@@ -487,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0098-validate-binary-search-tree) |
 | [0162-find-peak-element](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0400-nth-digit](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0400-nth-digit) |
 | [0450-delete-node-in-a-bst](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0450-delete-node-in-a-bst) |
 | [0540-single-element-in-a-sorted-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0540-single-element-in-a-sorted-array) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -539,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0273-integer-to-english-words](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0273-integer-to-english-words) |
 | [0326-power-of-three](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0342-power-of-four) |
+| [0400-nth-digit](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0400-nth-digit) |
 | [0415-add-strings](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0415-add-strings) |
 | [0445-add-two-numbers-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0509-fibonacci-number) |
