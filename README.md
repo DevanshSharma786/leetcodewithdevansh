@@ -315,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2951-find-the-peaks](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/2951-find-the-peaks) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3254-find-the-power-of-k-size-subarrays-i](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3254-find-the-power-of-k-size-subarrays-i) |
 | [3693-climbing-stairs-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3693-climbing-stairs-ii) |
 | [3731-find-missing-elements](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3731-find-missing-elements) |
 ## Monotonic Stack
@@ -343,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2401-longest-nice-subarray](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/2401-longest-nice-subarray) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3254-find-the-power-of-k-size-subarrays-i](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3254-find-the-power-of-k-size-subarrays-i) |
 ## Monotonic Queue
 |  |
 | ------- |
