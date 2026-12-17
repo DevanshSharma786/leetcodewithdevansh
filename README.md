@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2716-minimize-string-length](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/2716-minimize-string-length) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3026-maximum-good-subarray-sum](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3026-maximum-good-subarray-sum) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3731-find-missing-elements](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3731-find-missing-elements) |
 ## Linked List
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2951-find-the-peaks](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/2951-find-the-peaks) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3026-maximum-good-subarray-sum](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3026-maximum-good-subarray-sum) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3254-find-the-power-of-k-size-subarrays-i](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3254-find-the-power-of-k-size-subarrays-i) |
 | [3693-climbing-stairs-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3693-climbing-stairs-ii) |
@@ -691,6 +693,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0724-find-pivot-index) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [3026-maximum-good-subarray-sum](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/3026-maximum-good-subarray-sum) |
 ## String Matching
 |  |
 | ------- |
