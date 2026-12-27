@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0217-contains-duplicate) |
+| [0220-contains-duplicate-iii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0229-majority-element-ii) |
 | [0295-find-median-from-data-stream](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0347-top-k-frequent-elements) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0260-single-number-iii) |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0220-contains-duplicate-iii) |
 | [0239-sliding-window-maximum](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0239-sliding-window-maximum) |
 | [0658-find-k-closest-elements](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0658-find-k-closest-elements) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -572,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0220-contains-duplicate-iii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0220-contains-duplicate-iii) |
 | [0347-top-k-frequent-elements](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0912-sort-an-array) |
@@ -756,4 +760,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0912-sort-an-array) |
+## Ordered Set
+|  |
+| ------- |
+| [0220-contains-duplicate-iii](https://github.com/DevanshSharma786/leetcodewithdevansh/tree/master/0220-contains-duplicate-iii) |
 <!---LeetCode Topics End-->
